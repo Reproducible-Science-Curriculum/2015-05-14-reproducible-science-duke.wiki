@@ -1,1 +1,5 @@
-Welcome to the wiki for the inaugural Reproducible Science Workshop, which is scheduled to take place at Duke University on May 14-15, 2015.
+# Tools, Resources, and Practices for Reproducible Science: A Bootcamp
+
+This inaugural Reproducible Science Workshop is scheduled to take place at Duke University in the [EDGE Workshop Room in Bostock Library](http://library.duke.edu/edge/), on May 14-15, 2015.
+
+Making science more reproducible has enormous potential to accelerate scientific advance. For computation-heavy research, which is increasingly pervasive across the sciences, this is particularly true, and yet is often seen as difficult to achieve. In this 2-day bootcamp-style hands-on workshop, we will teach a number of tools, resources, and practices that can be employed today to make one's computational science more reproducible. The course is the result of the [Reproducible Science Curriculum Hackathon](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014) that was held December 8-11, 2014, at the National Evolutionary Synthesis Center ([NESCent](http://nescent.org) in Durham.
