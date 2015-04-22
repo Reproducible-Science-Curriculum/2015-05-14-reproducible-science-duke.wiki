@@ -1,10 +1,7 @@
 ## Intro
 
 
-## Organization I
-
-
-## Organization II
+## Organization
 
 
 ## Automation
